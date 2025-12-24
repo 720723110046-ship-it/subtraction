@@ -11,12 +11,13 @@ public class Main {
         System.out.print("Enter second number: ");
         int b = sc.nextInt();
 
-        // Calculate sum
-        int sum = a + b;
+        // Calculate subtraction
+        int result = a - b;
 
         // Display result
-        System.out.println("Sum = " + sum);
+        System.out.println("Difference = " + result);
 
         sc.close();
     }
 }
+
